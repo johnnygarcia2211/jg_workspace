@@ -16,12 +16,8 @@
 			"Enabled": true
 		},
 		{
-			"Name": "Aura",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac"
-			]
+			"Name": "Volumetrics",
+			"Enabled": true
 		}
 	],
 	"AdditionalPluginDirectories": [
